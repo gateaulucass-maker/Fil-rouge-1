@@ -24,3 +24,13 @@
 - Plan : copie de travail interne/lucas/5-4-cdc-v2-v2.html. Fait : PS1 achat, PS5 contrôle senior, PS6 panne (tableaux d'étapes), CA-01/02 et CA-67 à CA-72, RG-A1 à RG-A11, US-A1 redéfini. Reste : stacks, exigences, faisabilité, risques, annexes A à D, page de garde, longueur, PDF.
 - Hypothèses : accord avant photos renommé RG-A10 et retour 30 j RG-A11 (conflit de numéros RG19/RG20 avec Camille) ; US-A2 (installation par code) non repris, couvert par US-N11 en PS2 ; PS1 s'arrête au colis, PS2 prend la mise en service ; pas de persona acheteur : l'acheteuse est Sandrine.
 - Faisabilité (ressources, calendrier, budget) : aucune source dans le repo, à demander à Camille et Clément.
+
+- 2026-12-10 : MoSCoW + RICE v2 (retour de Lucas : sans achat ni site, sans vidéo ni caméra, Won't réaliste, cadre d'abord) dans docs/briefs/moscow-rice-fonctionnalites-2026-12-10.md (+ .tsv) : 47 lignes, 17 Must (52 j-p), 16 Should, 14 Could, 15 Won't. Hypothèses prudentes : R, I, C, E sont de moi, effort à valider par Clément ; seuil Should = score 40 ; alerte 48 h promue en Must ; BeReal sorti du produit ; PS1 Achat du CDC non touché (décision à demander). Rien commité.
+- 2026-12-10 : Jira lu sur capture (16 tickets : 10 stories, 6 bleus dont SCRUM-20 qui n'est pas une table). Croisé avec le MoSCoW v2 dans docs/briefs/jira-vs-moscow-2026-12-10.md. Hypothèses : SCRUM-9 = le senior voit défiler les photos (ENV2) ; SCRUM-19 = toucher ou réaction sur photo ; 9 Must sans story, ~10 tables nécessaires contre 5. Rien commité.
+- 2026-12-10 : tableau Jira contre MoSCoW créé dans le FigJam fil-rouge-B2, page KPI produit (table native 675:4922, titre 675:5043), modifiable cellule par cellule. Source = capture Jira seulement. Rien commité.
+
+## 2026-12-10 : CDC final V2 (Lucas)
+- Livré en local : S1-2026-2027/04-cahier-des-charges/interne/lucas/5-5-cdc-final-v2.html (+ PDF local, 16 p dont 10 hors annexes). Base : 5-4 de Camille, inchangé.
+- Hypothèses prudentes : rappel 48 h ; panne 30 min (le blueprint de Clément dit 24 h) ; Hugo 16 ans ; acheteuse = Sandrine sans persona ICP ; notification du jour à tour de rôle (RG8) ; alerte 48 h en Must ; BeReal sorti ; RG11 absente ; RG9b = 24/48/72 h ; seuil de notification 60 s.
+- À valider par Camille : objectifs O1 à O4, sources des besoins B1 à B4, contributions nominatives (annexe B question 1).
+- PDF non commité (hook : PDF hors rendus/ interdit). Placement en rendus/ après accord de l'équipe.
